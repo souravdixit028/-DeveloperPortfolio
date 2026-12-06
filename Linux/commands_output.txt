@@ -1,0 +1,65 @@
+========== HOME DIRECTORY ==========
+total 27477
+drwxr-xr-x 1 sourav dixit 197609        0 Dec  6 13:58 -DeveloperPortfolio/
+drwxr-xr-x 1 sourav dixit 197609        0 Dec  6 13:55 ./
+drwxr-xr-x 1 sourav dixit 197609        0 Jul 15 17:48 ../
+-rw-r--r-- 1 sourav dixit 197609    18921 Dec  6 13:54 .bash_history
+drwxr-xr-x 1 sourav dixit 197609        0 Dec  4 21:03 .copilot/
+-rw-r--r-- 1 sourav dixit 197609      136 Nov 15 18:47 .gitconfig
+drwxr-xr-x 1 sourav dixit 197609        0 Nov 15 18:30 .github-copilot-cli/
+-rw-r--r-- 1 sourav dixit 197609       40 Nov 15 18:25 .gitignore
+-rw-r--r-- 1 sourav dixit 197609       26 Nov 18 22:09 .lesshst
+-rw-r--r-- 1 sourav dixit 197609     1607 Nov 18 21:46 .viminfo.tmp
+-rw-r--r-- 1 sourav dixit 197609     1113 Dec  4 20:45 .viminfy.tmp
+-rw-r--r-- 1 sourav dixit 197609     1432 Nov 18 22:14 .viminfz.tmp
+drwxr-xr-x 1 sourav dixit 197609        0 Jul 24 10:44 .vscode/
+drwxr-xr-x 1 sourav dixit 197609        0 Jul 24 10:43 .vscode-shared/
+drwxr-xr-x 1 sourav dixit 197609        0 Dec  6 13:45 API/
+drwxr-xr-x 1 sourav dixit 197609        0 Jul 15 17:12 AppData/
+lrwxrwxrwx 1 sourav dixit 197609       30 Jul 15 17:12 Application Data -> /c/Users/dixit/AppData/Roaming/
+drwxr-xr-x 1 sourav dixit 197609        0 Jul 15 17:15 Contacts/
+lrwxrwxrwx 1 sourav dixit 197609       58 Jul 15 17:12 Cookies -> /c/Users/dixit/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 sourav dixit 197609        0 Jul 15 18:53 Documents/
+drwxr-xr-x 1 sourav dixit 197609        0 Dec  6 14:12 Downloads/
+drwxr-xr-x 1 sourav dixit 197609        0 Jul 15 17:15 Favorites/
+-rw-r--r-- 1 sourav dixit 197609       20 Jul 24 11:14 FirstProgram.py
+drwxr-xr-x 1 sourav dixit 197609        0 Jul 15 17:15 Links/
+drwxr-xr-x 1 sourav dixit 197609        0 Dec  6 13:45 Linux/
+lrwxrwxrwx 1 sourav dixit 197609       28 Jul 15 17:12 Local Settings -> /c/Users/dixit/AppData/Local/
+lrwxrwxrwx 1 sourav dixit 197609       24 Jul 15 17:12 My Documents -> /c/Users/dixit/Documents/
+-rw-r--r-- 1 sourav dixit 197609 17825792 Dec  6 10:41 NTUSER.DAT
+-rw-r--r-- 1 sourav dixit 197609    65536 Jul 15 17:12 NTUSER.DAT{b3e24928-80aa-11f1-96f7-c214b3036851}.TM.blf
+-rw-r--r-- 1 sourav dixit 197609   524288 Jul 15 17:12 NTUSER.DAT{b3e24928-80aa-11f1-96f7-c214b3036851}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 sourav dixit 197609   524288 Jul 15 17:12 NTUSER.DAT{b3e24928-80aa-11f1-96f7-c214b3036851}.TMContainer00000000000000000002.regtrans-ms
+lrwxrwxrwx 1 sourav dixit 197609       66 Jul 15 17:12 NetHood -> /c/Users/dixit/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+drwxr-xr-x 1 sourav dixit 197609        0 Dec  6 11:07 OneDrive/
+drwxr-xr-x 1 sourav dixit 197609        0 Dec  6 13:45 Portfolio/
+drwxr-xr-x 1 sourav dixit 197609        0 Nov 18 22:48 Postman/
+lrwxrwxrwx 1 sourav dixit 197609       66 Jul 15 17:12 PrintHood -> /c/Users/dixit/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+lrwxrwxrwx 1 sourav dixit 197609       55 Jul 15 17:12 Recent -> /c/Users/dixit/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 sourav dixit 197609        0 Jul 15 17:15 Saved Games/
+drwxr-xr-x 1 sourav dixit 197609        0 Dec  6 13:45 Screenshots/
+drwxr-xr-x 1 sourav dixit 197609        0 Sep  3 10:44 Searches/
+lrwxrwxrwx 1 sourav dixit 197609       55 Jul 15 17:12 SendTo -> /c/Users/dixit/AppData/Roaming/Microsoft/Windows/SendTo/
+drwxr-xr-x 1 sourav dixit 197609        0 Dec  6 13:45 ShellScripts/
+lrwxrwxrwx 1 sourav dixit 197609       59 Jul 15 17:12 Start Menu -> /c/Users/dixit/AppData/Roaming/Microsoft/Windows/Start Menu/
+lrwxrwxrwx 1 sourav dixit 197609       58 Jul 15 17:12 Templates -> /c/Users/dixit/AppData/Roaming/Microsoft/Windows/Templates/
+drwxr-xr-x 1 sourav dixit 197609        0 Nov 15 21:12 cse103-lab-LAB3/
+drwxr-xr-x 1 sourav dixit 197609        0 Nov 15 18:56 cse103_lab/
+drwxr-xr-x 1 sourav dixit 197609        0 Dec  6 13:48 developer-portfolio/
+-rw-r--r-- 1 sourav dixit 197609        0 Nov 15 18:16 git
+-rw-r--r-- 1 sourav dixit 197609  4506624 Jul 15 17:12 ntuser.dat.LOG1
+-rw-r--r-- 1 sourav dixit 197609  4506624 Jul 15 17:12 ntuser.dat.LOG2
+-rw-r--r-- 1 sourav dixit 197609       20 Jul 15 17:12 ntuser.ini
+drwxr-xr-x 1 sourav dixit 197609        0 Dec  3 22:15 python/
+-rw-r--r-- 1 sourav dixit 197609     5645 Nov 22 16:51 users.json
+========== RUNNING PROCESSES ==========
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      215     173     214        652  pty0      197609 14:44:53 /usr/bin/head
+      214     173     214      14268  pty0      197609 14:44:53 /usr/bin/ps
+      173     172     173      21052  pty0      197609 13:55:27 /usr/bin/bash
+      172       1     172      23992  ?         197609 13:55:27 /usr/bin/mintty
+========== DISK USAGE ==========
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  454G  111G  344G  25% /
+========== MEMORY USAGE ==========
